@@ -1,4 +1,4 @@
-# 🔐 PortSwigger Web Security Academy — Hands-on Labs & Research
+#  PortSwigger Web Security Academy — Hands-on Labs & Research
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-PortSwigger%20Web%20Security%20Academy-orange?style=for-the-badge" />
@@ -140,6 +140,52 @@ I follow a structured approach when investigating and documenting vulnerabilitie
 6. **Analyze the Root Cause** — Understand why the vulnerability exists and what security assumptions failed.
 
 7. **Explore Mitigation** — Investigate appropriate security controls and defensive approaches.
+
+---
+
+## ✍️ Handwritten Notes — Learning Through My Own Understanding
+
+I believe completing a security lab is not the same as truly understanding the vulnerability. Being able to reproduce an exploit is important, but being able to independently explain what happened, why it happened, and how it was exploited is equally important.
+
+That's why I've started maintaining **handwritten notes for the labs and concepts I learn** throughout my PortSwigger journey.
+
+My approach is different from simply copying lab descriptions, theoretical explanations, or AI-generated notes.
+
+### 🧠 My Learning Process
+
+I follow a simple process:
+
+1. **Learn & Explore** — I begin by understanding the vulnerability or concept, exploring the application, and working through the lab. I use AI as a learning assistant whenever I need clarification, technical explanations, or guidance.
+
+2. **Understand the Exploitation** — I focus on understanding how I identified the vulnerability, why the application was vulnerable, how the attack worked, and how the payload was constructed.
+
+3. **Disconnect & Recall** — Once I complete the lab or finish learning a concept, I close my laptop. I deliberately step away from the screen instead of immediately copying explanations or generating notes.
+
+4. **Write From Memory** — I take my notebook and write down everything I understood in my own words:
+   - What vulnerability or concept did I learn?
+   - How did I identify the vulnerability in the application?
+   - What made the application vulnerable?
+   - How did I approach the exploitation?
+   - How did I construct the payload?
+   - What did I learn from the entire process?
+
+5. **Reconstruct My Understanding** — I use my handwritten notes to recall and explain the entire process independently, without relying on AI-generated content or copying existing explanations.
+
+### 📓 Current Progress
+
+I've started this practice with my Cross-Site Scripting (XSS) labs, where I have already maintained handwritten notes for more than 10 labs.
+
+My Web LLM Attacks and Web Cache Deception collections currently do not have handwritten documentation. However, as I progress into upcoming vulnerability categories and complete more labs, I intend to gradually extend this practice to every lab.
+
+### 🎯 Why I Follow This Approach
+
+My objective is not just to collect solved labs or accumulate technical documentation.
+
+I want to develop the ability to independently recall, understand, explain, and reproduce the security concepts and exploitation techniques I've learned.
+
+**AI helps me learn, but my understanding should not depend on AI.**
+
+I want my handwritten notes to reflect what I actually learned, what I understood, and how I approached a vulnerability — not simply what an AI tool or an online resource told me.
 
 ---
 
